@@ -1,0 +1,17 @@
+{
+  "name": "mind-vision-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Think better. Speak better. Build better.",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "precache": "node tools/precache.mjs",
+    "icons": "node tools/icons.mjs",
+    "test": "node --test 'tests/unit/*.test.js'",
+    "test:e2e": "playwright test",
+    "check": "node tools/precache.mjs --check && npm test"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": { "@playwright/test": "1.63.0" }
+}
